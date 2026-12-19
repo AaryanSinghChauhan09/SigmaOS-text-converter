@@ -1,6 +1,6 @@
 ---
 name: sigmaos-text-converter-maintenance
-description: Maintain SigmaOS-text-converter (system): Text converter component for SigmaOS
+description: "Maintain SigmaOS-text-converter (system): Text converter component for SigmaOS"
 ---
 
 # SigmaOS-text-converter Maintenance & Parity Skill
