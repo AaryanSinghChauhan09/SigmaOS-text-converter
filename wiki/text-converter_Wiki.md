@@ -1,6 +1,6 @@
 # SigmaOS-text-converter Component Wiki
 
-Text converter component for SigmaOS
+text-converter backend-dispatch wrapper - document conversion CLI
 
 ## Component contract
 
