@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Text converter component for SigmaOS
+- **Description:** text-converter backend-dispatch wrapper - document conversion CLI
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-text-converter` · Version `0.1.0` · Kind `common_lib` · Category `Developer Tools`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

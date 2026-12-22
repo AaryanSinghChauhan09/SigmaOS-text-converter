@@ -1,6 +1,6 @@
 # SigmaOS-text-converter
 
-- **Description:** Text converter component for SigmaOS
+- **Description:** text-converter backend-dispatch wrapper - document conversion CLI
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 3 source file(s), ~763 non-empty LOC
 - **Tests:** `tests/` present
