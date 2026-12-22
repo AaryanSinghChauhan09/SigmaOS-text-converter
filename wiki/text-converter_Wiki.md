@@ -4,7 +4,7 @@ text-converter backend-dispatch wrapper - document conversion CLI
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-text-converter`
 - **Depends on:** SigmaOS-system
 - **Maturity:** Implemented
 - **Language:** rust
